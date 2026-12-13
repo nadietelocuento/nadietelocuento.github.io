@@ -1,0 +1,11 @@
+body { margin: 0; font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #fbf7ef; color: #222; line-height: 1.6; }
+main { max-width: 720px; margin: 0 auto; padding: 40px 20px; }
+h1 { font-size: 2.2em; margin: 0 0 .2em; color: #b3261e; }
+h2 { margin-top: 1.8em; font-size: 1.25em; }
+.lema { font-size: 1.2em; font-weight: 600; margin-top: 0; }
+.fecha { color: #777; margin-top: 0; }
+a { color: #b3261e; }
+.redes { list-style: none; padding: 0; display: flex; gap: 12px; flex-wrap: wrap; }
+.redes a { display: inline-block; padding: 10px 18px; border-radius: 999px; background: #222; color: #fff; text-decoration: none; font-weight: 600; }
+footer { text-align: center; color: #777; font-size: .9em; padding: 20px; border-top: 1px solid #e5dccb; }
+hr { border: none; border-top: 1px solid #e5dccb; margin: 2.5em 0; }
